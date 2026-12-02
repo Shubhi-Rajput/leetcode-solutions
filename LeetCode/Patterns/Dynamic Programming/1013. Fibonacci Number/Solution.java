@@ -3,6 +3,9 @@ class Solution {
         if(n<=1){
             return n;
         }
-        return fib(n-1)+fib(n-2);
+        int prev1=0;
+        int curr=0;
+        int prev2=0;
+        for(int i=0;i<=n;i++)
     }
 }
