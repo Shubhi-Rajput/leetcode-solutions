@@ -8,8 +8,8 @@
 String, Dynamic Programming, Backtracking, Bracket Sequences
 
 ### 🚀 Performance
-- **Runtime:** 6 ms
-- **Memory:** 49.6 MB
+- **Runtime:** 7 ms
+- **Memory:** 49.8 MB
 
 ---
 
